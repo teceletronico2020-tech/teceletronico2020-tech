@@ -1,16 +1,13 @@
-## Hi there 👋
+# RM_Reparotech
 
-<!--
-**teceletronico2020-tech/teceletronico2020-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aplicações leves em HTML/JS, empacotamento Android (APK/Capacitor) e utilitários em Python.
 
-Here are some ideas to get you started:
+## Projetos em destaque
+- **Controle Nutricional** — IMC, metas de macros e histórico:
+  - Web: https://teceletronico2020-tech.github.io/controle-nutricional/
+  - Código e APK: https://github.com/teceletronico2020-tech/controle-nutricional/releases
+- **Controle Financeiro** — Registo de receitas/despesas, alocação e exportação CSV:
+  - Repositório: https://github.com/teceletronico2020-tech/controle-financeiro
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+`HTML5` · `JavaScript` · `Capacitor` · `Android APK` · `Python`
